@@ -22,7 +22,7 @@ COPY . .
 RUN npm run build
 
 # --- Runtime ---
-FROM nginx:stable-alpine@sha256:db30a8e56d06281277a92493b045cb034016e931706ca8e937cf0a7807815775 AS runtime
+FROM nginx:stable-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3 AS runtime
 
 # htpasswd (apache2-utils) is used by the entrypoint to build the Basic Auth
 # password file from env at container start.
