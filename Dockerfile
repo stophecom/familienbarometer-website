@@ -1,5 +1,5 @@
 # Pinned by digest for reproducible, patch-auditable builds (bump via Dependabot)
-FROM node:22-slim@sha256:d9f850096136edbc402debdd8729579a288aac64574ada0ff4db26b6ae58b0b2 AS build
+FROM node:26-slim@sha256:0266f6c9d930c7e62881a56f737231ea23fc02b0e96703da0784a09032f71389 AS build
 
 ENV HUSKY=0
 ENV NODE_OPTIONS=--max_old_space_size=4096
